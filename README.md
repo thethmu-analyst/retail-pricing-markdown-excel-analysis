@@ -21,10 +21,12 @@ When reviewing SKU performance each month, a retail team must decide:
 ## 3. Visuals
 
 ### Markdown Depth vs. Units Sold
-![Markdown Depth vs. Units Sold](markdown_vs_volume.png)
+<img width="960" height="540" alt="Scatter Chart (markdown_vs_volume png)" src="https://github.com/user-attachments/assets/f05d8d43-a319-41de-a5f1-f9af523b5b9a" />
+
 
 ### SKU Summary & Pricing Buckets
-![SKU Summary Table](sku_summary_buckets.png)
+<img width="960" height="540" alt="SKU_Summary" src="https://github.com/user-attachments/assets/b791bdfa-4e5f-4ee5-afd6-5b683254e39c" />
+
 
 ## 4. Key Takeaways
 - **Discount-Driven Volume:** SKUs such as `bed2` (18% drop, 487 units), `computers4` (28% drop, 341 units), and `furniture2` (32% drop, 527 units) show strong volume at discounted prices.
